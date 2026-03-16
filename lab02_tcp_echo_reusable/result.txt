@@ -1,0 +1,8 @@
+server is listening
+new client accepted ('127.0.0.1', 54551)
+received Hi
+client left, waiting for next
+
+message (exit to quit): Hi
+echo Hi
+message (exit to quit): 

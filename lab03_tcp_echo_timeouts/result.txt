@@ -1,0 +1,7 @@
+server is listening on 9090
+new client ('127.0.0.1', 54581)
+received I'm here
+client left
+
+message (exit to quit): I'm here
+echo I'm here
